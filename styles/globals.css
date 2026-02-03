@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-background text-dark antialiased;
+}
+
+::selection {
+  background: rgba(255, 153, 0, 0.2);
+}
